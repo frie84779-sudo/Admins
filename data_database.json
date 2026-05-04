@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "testuser1",
+      "points": 250,
+      "watchedVideos": [0, 1],
+      "lastActive": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "username": "testuser2",
+      "points": 150,
+      "watchedVideos": [0],
+      "lastActive": "2024-01-15T09:15:00Z"
+    }
+  ],
+  "videoUrls": [
+    "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "https://www.youtube.com/embed/jNQXAC9IVRw",
+    "https://www.youtube.com/embed/tgbNymZ7vqY"
+  ],
+  "messages": [],
+  "pendingWithdrawals": []
+}
